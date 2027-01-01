@@ -1,0 +1,279 @@
+{
+ "note": "Sheet names: place in the article (Table, Figure, Sec = section, App = appendix) - content",
+ "star": "* = not reported in the article",
+ "Overall Computational Results": {
+  "title": "Main experiment: every algorithm on the 135 instances and averages by problem size",
+  "sheets": {
+   "Sec 5.4 - Instance averages": "Every algorithm on every instance (means of the 3 runs): RPD of MLT and TC, HV, RDI, D1R, NNS, CPU",
+   "Sec 5.5 - Averages by size": "The same measures as means of the 5 instances of equal size",
+   "Figures 5 and 7 - Box plots": "HV (Figure 5) and RDI (Figure 7) on every instance; a box of Figure 5: 45 instances with the same V, routing SDR and EDR",
+   "Sec 5.5 - Best by size": "As \"Averages by size\", only the algorithm with the highest HV in every row"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["Minimum, RPD", "smallest value found on the instance; (value - Minimum) / Minimum", null],
+   ["HV", "hypervolume, high is good", "HV"],
+   ["RDI", "relative deviation index of HV, from 0 (best algorithm) to 100 (worst algorithm)", null],
+   ["D1R", "distance to the reference front, low is good", "D1R"],
+   ["NNS", "number of non-dominated solutions", null],
+   ["CPU", "processor time of a run (seconds)", null]
+  ]
+ },
+ "Results of All Runs": {
+  "title": "Main experiment: each run (3 runs of every algorithm on every instance)",
+  "sheets": {
+   "Sec 5.4 - Order-based": "NSGA-II and Q-NSGA-II, order-based shipping: each run",
+   "Sec 5.4 - Sub-lot-based": "NSGA-II and Q-NSGA-II, sub-lot-based shipping: each run",
+   "Sec 5.6 - Order-based control": "Control versions, order-based shipping: each run",
+   "Sec 5.6 - Sub-lot-based control": "Control versions, sub-lot-based shipping: each run"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["Control (20%), (80%)", "control versions: the same local search as in Q-NSGA-II, but its moves are chosen at random", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["HV", "hypervolume, high is good", "HV"],
+   ["D1R", "distance to the reference front, low is good", "D1R"],
+   ["NNS", "number of non-dominated solutions", null],
+   ["CPU", "processor time of a run (seconds)", null]
+  ]
+ },
+ "Additional Results/Statistical Analysis": {
+  "title": "Main experiment: tables, data of the figures and statistical tests (Sections 5.3-5.7, Appendix D.2)",
+  "sheets": {
+   "Sec 5.3 - Reference fronts": "Number of points and corner values of the reference front of every instance and shipping mode",
+   "Table 3 - Friedman ranks": "Friedman mean ranks by HV",
+   "Sec 5.4 - Ranks (order-based)": "Mean ranks by HV and D1R; p against the best ranked algorithm",
+   "Sec 5.4 - Ranks (sub-lot-based)": "The same for sub-lot-based shipping",
+   "Sec 5.4 - Best algorithm": "Friedman test, best ranked algorithms and those not significantly different",
+   "Sec 5.4 - RDI": "Mean, median and quartiles of RDI (means in Figure 7)",
+   "Table 4 - Components": "Production, delivery, routing and crossover compared; the rows of the methods are not in Table 4",
+   "Figure 6 - Main effects": "Mean HV, D1R and NNS of every strategy, operator, method and size",
+   "Sec 5.4 - Routing and crossover": "Routing and crossover compared for every method",
+   "Figure 8 - Size effects": "Mean HV and D1R of the best NSGA-II and the best Q-NSGA-II algorithm by size",
+   "Table 5 - ANOVA (HV)": "Three-way ANOVA of HV; Table 5 has the rows of the best NSGA-II and the best Q-NSGA-II algorithm",
+   "Sec 5.5 - ANOVA checks (HV)": "Levene and Shapiro-Wilk tests; the article reports the result of the Shapiro-Wilk test",
+   "Sec 5.5 - ANOVA (D1R)": "The same ANOVA for D1R *",
+   "Sec 5.5 - ANOVA checks (D1R)": "Levene and Shapiro-Wilk tests *",
+   "Figure 9 - Interactions": "Mean HV and D1R of every pair of factor levels",
+   "Sec 5.5 - HV by M and V": "Mean HV of the best NSGA-II and the best Q-NSGA-II algorithm for every M and V",
+   "Sec 5.5 - Components by size": "DJS against ECBS and CCVA against FFFDVA for every M, J and V",
+   "Sec 5.5 - Production by method": "DJS against ECBS (CCVA) for every method and V",
+   "Sec 5.5 - Production by fleet": "Cheapest plans with an MLT of at most 1.2 times the smallest MLT, DJS and ECBS",
+   "Sec 5.5 - Production by limit": "TC of DJS and ECBS for several MLT limits",
+   "Sec 5.5 - Smallest MLT and TC": "Number of instances on which each strategy pair found the smallest MLT or TC",
+   "Sec 5.5 - Smallest MLT by size": "The same for the smallest MLT, for every M and V",
+   "Table 6 - Methods": "NSGA-II, Q-NSGA-II and control versions",
+   "Sec 5.6 - Methods": "NSGA-II and Q-NSGA-II compared, all instances and by size",
+   "Sec 5.6 - Learning": "Control versions against NSGA-II (local search) and Q-NSGA-II against the control versions (learned selection)",
+   "Sec 5.6 - Change of MLT and TC": "Smallest MLT and TC of a run: change from A to B (methods, strategies, shipping modes)",
+   "App D.2 - By combination": "The comparisons of the methods for every strategy combination",
+   "App D.2 - C metric (means)": "Mean C metric of the methods",
+   "App D.2 - C metric": "C metric for every strategy combination",
+   "Table 7 - Shipping modes": "Fronts of the two shipping modes compared; changes of the smallest MLT and TC: from order-based to sub-lot-based",
+   "Sec 5.7 - By instance": "The same for every instance",
+   "Sec 5.7 - Best algorithms": "Best algorithms of the two shipping modes against a common reference front *",
+   "Sec 4.3 - Operator success": "Local search: successful uses and share of the six operators *"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["Control (20%), (80%)", "control versions: the same local search as in Q-NSGA-II, but its moves are chosen at random", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null],
+   ["best NSGA-II, best Q-NSGA-II", "algorithm of the method with the best mean rank by HV in the shipping mode", null],
+   ["Instances", "group of instances of the row: all, or those with one value of M, J or V", null],
+   ["A, B", "the two options that a row compares", null],
+   ["p", "p value; for two options from the Wilcoxon signed-rank test", null],
+   ["p (Holm)", "p value with Holm correction", null],
+   ["Change, Share, Increase", "fractions: 0.05 = 5%", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["HV", "hypervolume, high is good", null],
+   ["D1R", "distance to the reference front, low is good", null],
+   ["NNS", "number of non-dominated solutions", null],
+   ["RDI", "relative deviation index of HV (or D1R, if given), from 0 (best algorithm) to 100 (worst algorithm)", null],
+   ["Mean rank", "Friedman mean rank, low is good", null],
+   ["C(A, B)", "C metric: share of the points of B that a point of A dominates or equals", null],
+   ["SS, df, MS, F", "sum of squares, degrees of freedom, mean square, F value", null],
+   ["Eta squared", "SS / total SS", null],
+   ["p (ranks)", "the same F test on the ranks of the values", null],
+   ["Share of learned selection", "part of the HV increase over NSGA-II that the control version does not reach", null],
+   ["Time ratio", "mean time of a run / mean time of a run of NSGA-II", null],
+   ["Production end", "completion of the last sub-lot in production (minutes)", null],
+   ["O1, ..., O6", "operators of the local search (Section 4.3)", null]
+  ]
+ },
+ "Additional Results/Control Versions": {
+  "title": "Main experiment: control versions of Q-NSGA-II, whose local search moves are chosen at random",
+  "sheets": {
+   "Sec 5.6 - Instance averages": "Control versions on every instance (means of the 3 runs)"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Control (20%), (80%)", "share of the offspring that the local search makes", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["Minimum, RPD", "smallest value found on the instance; (value - Minimum) / Minimum", null],
+   ["HV", "hypervolume, high is good", "HV"],
+   ["D1R", "distance to the reference front, low is good", "D1R"],
+   ["NNS", "number of non-dominated solutions", null],
+   ["CPU", "processor time of a run (seconds)", null]
+  ]
+ },
+ "Additional Results/Computation Times": {
+  "title": "Main experiment: computation times (processor time of a run)",
+  "sheets": {
+   "Table 6 - Time ratios": "Mean time by shipping mode and time ratios",
+   "Sec 5.6 - Methods": "Time of a run of every method",
+   "App D.2 - Strategies": "Mean time by production and delivery strategy",
+   "App D.2 - Problem size": "Mean time by M, J and V *"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["Control (20%), (80%)", "control versions: the same local search as in Q-NSGA-II, but its moves are chosen at random", null],
+   ["DJS, ECBS; CCVA, FFFDVA", "production strategies; delivery strategies", null],
+   ["Method A / Method B", "ratio of the mean times", null]
+  ]
+ },
+ "Additional Results/Local Search Operators": {
+  "title": "Main experiment: uses of the six operators in the local search of Q-NSGA-II and the control versions",
+  "sheets": {
+   "Sec 4.3 - Instance averages": "Uses and successful uses of the operators O1-O6 on every instance (means of the 3 runs) *",
+   "Sec 4.3 - Order-based": "The same for each run, order-based shipping *",
+   "Sec 4.3 - Sub-lot-based": "The same for each run, sub-lot-based shipping *"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["Control (20%), (80%)", "control versions: the same local search as in Q-NSGA-II, but its moves are chosen at random", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null],
+   ["O1, O2, O3", "machine decision; number of sub-lots of an order; orders of a trip together in the production sequence", null],
+   ["O4, O5, O6", "place in the production sequence; delivery decision; orders with near customers together", null],
+   ["Successful uses", "uses in moves that gave a new non-dominated solution", null]
+  ]
+ },
+ "Additional Results/Delivery Strategies": {
+  "title": "Main experiment: plans of the delivery strategies CCVA and FFFDVA in the final fronts of Q-NSGA-II (80%)",
+  "sheets": {
+   "Sec 5.4 - Comparison": "Plans of CCVA and FFFDVA: trips, vehicle fill, distance and waiting cost, MLT, TC",
+   "Sec 5.4 - Instance averages": "The same for every instance"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["Vehicle fill", "mean load of the trips / vehicle capacity", null],
+   ["Distance cost, Waiting cost", "TL", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["Change", "from CCVA to FFFDVA as a fraction: 0.05 = 5%", null],
+   ["p", "p value; for two options from the Wilcoxon signed-rank test", null]
+  ]
+ },
+ "Additional Results/Operating Modes": {
+  "title": "Main experiment: obtained fronts and the three operating modes chosen from them",
+  "sheets": {
+   "Figure 10 - Obtained fronts": "Obtained front of every instance; Figure 10 shows the instances 60, 65 and 70",
+   "Sec 5.7 - Price of speed": "RPD of TC when MLT may exceed its smallest value by 0, 1, 2, 5 or 10%",
+   "Table D1 - Operating modes": "Speed-oriented, balanced and cost-oriented mode: means by size",
+   "Tables D2 and D3 - Indicators": "Production and delivery indicators of the three modes by V",
+   "App D.3 - By instance": "The three modes on every instance (also the balanced points of Figure 10)"
+  },
+  "names": [
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["Speed-oriented, Cost-oriented", "plans of the front with the smallest MLT and with the smallest TC", null],
+   ["Balanced", "plan of the front that is nearest to both smallest values", null],
+   ["Instances", "group of instances of the row: all, or those with one value of M, J or V", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["RPD of MLT, RPD of TC", "(value - smallest value of the front) / smallest value of the front", null],
+   ["Mean lead time, Production end", "mean lead time of the orders, completion of the last sub-lot in production (minutes)", null],
+   ["Production cost", "processing, setup and inter-stage transfer cost (TL)", null],
+   ["Delivery cost", "fixed trip cost and distance cost (TL)", null],
+   ["Change of ...", "against the speed-oriented plan as a fraction: 0.05 = 5%", null],
+   ["Share of ...", "cost / TC", null],
+   ["Vehicle fill", "mean load of the trips / vehicle capacity", null],
+   ["Machine utilisation", "total processing time / (number of machines x end of production)", "Machine utilisation"],
+   ["Algorithm, Run", "algorithm and run that found the plan", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", null],
+   ["DJS-CCVA-SDR-CR1, ...", "production (DJS, ECBS), delivery (CCVA, FFFDVA) and routing strategy (SDR, EDR), crossover operator (CR1, CR2)", null]
+  ]
+ },
+ "Additional Results/Taguchi Design": {
+  "title": "Taguchi design: population size, generations and mutation probability (27 calibration instances)",
+  "sheets": {
+   "Figure 4 - Level means (HV)": "Mean HV of the parameter levels",
+   "Figure 4 - Level means (D1R)": "S/N ratio of D1R of the parameter levels",
+   "Sec 5.2 - Chosen values": "Chosen values of N, G and p_mut",
+   "App D.1 - L9 design": "Settings and results of the nine rows",
+   "App D.1 - ANOVA (HV)": "ANOVA of HV",
+   "App D.1 - ANOVA (D1R)": "ANOVA of the S/N ratio of D1R",
+   "App D.1 - Instance averages": "HV and D1R on every calibration instance (means of the 3 runs)",
+   "App D.1 - All runs": "The same for each run",
+   "App D.1 - Reference fronts": "Reference front of every calibration instance"
+  },
+  "names": [
+   ["N, G, p_mut", "population size, number of generations, mutation probability", null],
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["NSGA-II, Q-NSGA-II (20%)", "the two methods of the design, both with ECBS-CCVA-SDR-CR2", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["HV", "hypervolume, high is good; reference fronts of this experiment", null],
+   ["D1R", "distance to the reference front, low is good", null],
+   ["Response (HV)", "value used in the ANOVA of HV: mean HV of the row", null],
+   ["S/N (D1R)", "signal-to-noise ratio of D1R, high is good", null],
+   ["SS, df, MS, F", "sum of squares, degrees of freedom, mean square, F value", null],
+   ["error (column 4)", "the empty fourth column of the L9 design is the error", null]
+  ]
+ },
+ "Additional Results/Model Verification": {
+  "title": "Verification of the mixed-integer linear programming model (Section 3.2, Appendix B)",
+  "sheets": {
+   "Table B2 - Exact solutions": "Exact solutions and algorithms on the instance with three orders; the rows from \"Runs of the algorithms\" on are in the text",
+   "App B - Exact Pareto points": "The exact Pareto points: MLT, TC, cost items, sub-lots and trips",
+   "App B - Check of solutions": "Solutions of the decoding procedure and the same solutions with one broken rule: accepted or rejected by the model",
+   "App B - Check of equations": "Constraint rows of the solved model and of a second formulation written from the text of the article"
+  },
+  "names": [
+   ["Order-based, Sub-lot-based", "shipping modes: the whole order on one trip; sub-lots of an order can go on different trips", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["Model with equal sub-lots", "the model with the rule of the algorithms that an order is split into equal sub-lots", null],
+   ["DJS", "production strategy in which the solution itself gives the machine of every sub-lot", "of these with DJS"],
+   ["Point", "end points and points with the smallest MLT under a limit on TC", "Point"],
+   ["Broken rules", "rules of the problem that the solution breaks, checked without the model", "Broken rules"],
+   ["Sizes of the sub-lots", "1.2: 125 = sub-lot 2 of order 1 has 125 units", "Sizes of the sub-lots"],
+   ["Sub-lots on the trips", "sub-lots that each trip of a vehicle carries", "Sub-lots on the trips"],
+   ["decoded", "solutions of the decoding procedure (instances with 4, 5, 6 and 20 orders)", null],
+   ["decoded, order-based", "order-based solutions checked with the sub-lot-based model", null],
+   ["one unit too many, ...", "rule that is broken in a decoded solution; the model must reject it", null],
+   ["Largest difference", "difference of MLT or TC between the model and the calculation without the model", null],
+   ["Equation", "number of the equation in the article", null],
+   ["Rows", "constraint rows on the five instances with 3, 4, 5, 6 and 20 orders", null]
+  ]
+ },
+ "All Solutions": {
+  "title": "Main experiment: solutions in the final fronts of",
+  "names": [
+   ["Row", "one solution in the final front of a run", null],
+   ["Q-NSGA-II (20%), (80%)", "NSGA-II with a local search that makes 20% or 80% of the offspring; Q-learning chooses its moves", "Q-NSGA-II"],
+   ["Control (20%), (80%)", "control versions: the same local search as in Q-NSGA-II, but its moves are chosen at random", "Control"],
+   ["M, J, V", "machines per stage, orders, vehicles", null],
+   ["Solution", "number of the solution in the run, MLT increasing", null],
+   ["Non-dominated", "1: counts for HV, D1R and NNS; 0: another solution of the run has the same MLT and a lower TC, or the same TC and a shorter MLT", null],
+   ["MLT, TC", "maximum lead time (minutes), total cost (TL)", null],
+   ["Processing cost, ..., Waiting cost", "the six items of TC (TL)", null],
+   ["Trips, Sub-lots", "number of trips and of sub-lots", null],
+   ["Mean lead time, Production end", "mean lead time of the orders, completion of the last sub-lot in production (minutes)", null],
+   ["Vehicle fill", "mean load of the trips / vehicle capacity", null]
+  ]
+ }
+}

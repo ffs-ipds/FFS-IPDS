@@ -1,0 +1,7 @@
+# made by the program in code/
+code/build/
+code/ffs_ipds_run
+code/ffs_ipds_run.exe
+code/results*/
+code/analysis/__pycache__/
+code/verification/__pycache__/
